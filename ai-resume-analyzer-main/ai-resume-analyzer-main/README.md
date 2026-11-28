@@ -195,6 +195,3 @@ No category is a black box — the API returns the raw sub-scores and a one-line
 - This tool estimates ATS-friendliness heuristically; it does not reproduce any specific
   commercial ATS vendor's proprietary algorithm.
 
-## License
-
-MIT — use freely for personal or commercial projects.
